@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список дел</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="2.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-icon">✅</div>
+            <h1>Список дел</h1>
+        </div>
+        <div class="input-row">
+            <input type="text" value="Новый элемент списка" id="taskInput" placeholder="Введите задачу...">
+            <button class="stylebutton">Создать</button>
+            <button class="stylebutton2">Очистить</button>
+        </div>
+
+        <!-- Обертка для списка -->
+        <div class="list-wrapper" >
+            <div class="list">
+                <div class="item">
+                    <input type="checkbox">
+                    <div class="item-content">
+                        <label>Почесать кошку, которая очень хочет внимания и мурлычет</label>
+                        <sub>24.08.2023</sub>
+                    </div>
+                    <button class="deletebutton">❌</button>
+                </div>
+                <div class="item">
+                    <input type="checkbox">
+                    <div class="item-content">
+                        <label>Полить картошку на даче и собрать урожай</label>
+                        <sub>24.08.2023</sub>
+                    </div>
+                    <button class="deletebutton">❌</button>
+                </div>
+          
+                <div class="item">
+                    <input type="checkbox">
+                    <div class="item-content">
+                        <label>Полить картошку на даче и собрать урожай</label>
+                        <sub>24.08.2023</sub>
+                    </div>
+                    <button class="deletebutton">❌</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <label>Copyright</label> &copy; 2024 Список дел
+        </div>
+        </div>
+</body>
+</html>
